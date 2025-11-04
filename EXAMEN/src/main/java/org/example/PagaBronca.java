@@ -31,27 +31,27 @@ public class PagaBronca {
             switch (opcion.toLowerCase()){
                 case "profes":
                     multi = (puntosbronca * 10);
-                    System.out.println("Nivel de la bronca" + contador + ":" + multi);
+                    System.out.println("Nivel de la bronca " + contador + ": " + multi);
                     suma = (multi+suma);
                     break;
                 case "padre":
                     multi = (puntosbronca * 100);
-                    System.out.println("Nivel de la bronca" + contador + ":" + multi);
+                    System.out.println("Nivel de la bronca " + contador + ": " + multi);
                     suma = (multi+suma);
                     break;
                 case "madre":
                     multi = (puntosbronca * 100);
-                    System.out.println("Nivel de la bronca" + contador + ":" + multi);
+                    System.out.println("Nivel de la bronca " + contador + ": " + multi);
                     suma = (multi+suma);
                     break;
                 case "monitor", "monitor (extraescolares)":
                     multi = (puntosbronca * 5);
-                    System.out.println("Nivel de la bronca" + contador + ":" + multi);
+                    System.out.println("Nivel de la bronca " + contador + ": " + multi);
                     suma = (multi+suma);
                     break;
                 case "suegra":
                     multi = (puntosbronca * 1000);
-                    System.out.println("Nivel de la bronca" + contador + ":" + multi);
+                    System.out.println("Nivel de la bronca " + contador + ": " + multi);
                     suma = (multi+suma);
                     break;
                 default:
